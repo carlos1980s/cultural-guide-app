@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cultural Guide</string>
+    <string name="location_permission_required">Location permission is required for the cultural guide to work</string>
+    <string name="location_unavailable">Location currently unavailable</string>
+    <string name="getting_location">Getting your location...</string>
+    <string name="welcome_message">Hello! I\'m your cultural guide. I\'ll share interesting stories about places around you as you explore the city.</string>
+    <string name="send_message_hint">Ask me about this place...</string>
+    <string name="send">Send</string>
+    <string name="error_generating_story">Sorry, I couldn\'t generate a story right now. Please try again.</string>
+    <string name="no_internet_connection">No internet connection available</string>
+</resources>
